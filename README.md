@@ -50,8 +50,8 @@ Exemplo de Saída no Terminal:
 
 Abaixo está o gráfico que demonstra a redução de conflitos ao longo das gerações:
 
-![Gráfico de Evolução](./img/grafico_evolucao.png)
+![Gráfico de Evolução](./img/grafico_final_8.png)
 
 Aqui está a solução encontrada para 8 Rainhas:
 
-![Tabuleiro Final](./img/tabuleiro_final.png)
+![Tabuleiro Final](./img/tabuleiro_final_8.png)
